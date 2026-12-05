@@ -1,0 +1,2 @@
+:HL["/guitarra-lab/_next/static/css/9824a47d6f4d8f09.css","style"]
+0:{"tree":{"name":"","param":null,"prefetchHints":16,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":0,"slots":null}}},"staleTime":300,"buildId":"eUwG42PX4L5_YCHGChykn"}

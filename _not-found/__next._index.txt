@@ -1,0 +1,5 @@
+1:"$Sreact.fragment"
+2:I[7121,[],""]
+3:I[4581,[],""]
+:HL["/guitarra-lab/_next/static/css/9824a47d6f4d8f09.css","style"]
+0:{"rsc":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/guitarra-lab/_next/static/css/9824a47d6f4d8f09.css","precedence":"next"}]],["$","html",null,{"lang":"pt-BR","className":"dark","children":["$","body",null,{"className":"antialiased","children":["$","$L2",null,{"parallelRouterKey":"children","template":["$","$L3",null,{}]}]}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"eUwG42PX4L5_YCHGChykn"}
