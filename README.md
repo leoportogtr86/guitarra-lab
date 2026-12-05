@@ -1,5 +1,7 @@
 # Guitarra Lab
 
+**Site no GitHub Pages:** [Abrir Guitarra Lab](https://leoportogtr86.github.io/guitarra-lab/)
+
 Explorador didático de guitarras em 3D, em português. Modelos: Stratocaster, Telecaster e Les Paul.
 
 ## Experiência
