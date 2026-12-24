@@ -23,4 +23,6 @@
   .topbar nav button.nav-active:after { bottom: 2px; }
   .choose-copy h1 { line-height: 1.15; }
   .choose-copy h1 br { display: initial; }
+  .stage .scene-host { top: 130px; bottom: 190px; }
+  .part-label { bottom: 171px; }
 }
